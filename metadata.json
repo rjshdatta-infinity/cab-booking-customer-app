@@ -1,0 +1,6 @@
+{
+  "name": "Ride Booking",
+  "description": "A ride-hailing app with live maps, interactive booking sheet, in-memory simulations, and Firestore tracking.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
